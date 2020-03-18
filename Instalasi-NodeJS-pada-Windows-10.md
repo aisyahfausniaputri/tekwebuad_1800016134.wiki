@@ -1,9 +1,9 @@
 1. ulasan mengenai teknologi NodeJS 
 Node.js adalah platform perangkat lunak pada sisi peladen dan aplikasi jaringan. Ditulis dengan bahasa JavaScript dan dijalankan pada Windows, Mac OS X, dan Linux tanpa perubahan kode program. Node.js memiliki pustaka peladen HTTP sendiri sehingga memungkinkan untuk menjalankan peladen web tanpa menggunakan program peladen web seperti Apache atau Lighttpd.
 Node.js pertama kali diciptakan dan diperkenalkan untuk pengguna pada sistem Linux pada tahun 2009. Node.js dikembangkan oleh Ryan Dahl dan disponsori oleh Joyent, perusahaan tempat ia bekerja.
+
 2. ekosistem sistem operasi pada perangkat anda 
-
-
+sistem oprasi yang di gunakan adalah windows 10 dan 64 bit
 
 3. langkah-langkah untuk melakukan instalasi NodeJS pada sistem komputer anda 
 - pertama kita harus mendownload NodeJs, dan disini saya mendownload windows instller karena saya menggunakan sistem operasi windows.
