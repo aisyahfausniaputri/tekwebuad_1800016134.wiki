@@ -13,4 +13,5 @@ Node.js pertama kali diciptakan dan diperkenalkan untuk pengguna pada sistem Lin
 - kemudian, mengecek instalasi NodeJS dengan membuka cmd terus ketik npm-v atau node-v
 
 4. cantumkan hasil instalasi berupa screenshoot versi nodejs dan npm yang berhasil di pasang 
-- 
+(https://user-images.githubusercontent.com/62318719/76927448-8b42e900-6911-11ea-9d3e-c12f09fee793.png)
+
