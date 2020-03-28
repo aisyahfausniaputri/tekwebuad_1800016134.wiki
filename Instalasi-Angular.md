@@ -20,6 +20,5 @@ NIM : 1800016134
 ![image](https://user-images.githubusercontent.com/62318719/77818342-dafe7e80-708e-11ea-96eb-ebb4220c0b04.png)
 ![image](https://user-images.githubusercontent.com/62318719/77818350-e5207d00-708e-11ea-82eb-8fa5659b9619.png)
 ![image](https://user-images.githubusercontent.com/62318719/77818357-efdb1200-708e-11ea-9bc0-318a12d57880.png)
-![image](https://user-images.githubusercontent.com/62318719/77818362-f9fd1080-708e-11ea-8b6b-c5a1bd700265.png)
 ![image](https://user-images.githubusercontent.com/62318719/77818367-02554b80-708f-11ea-9842-7de9cd4f9060.png)
 
